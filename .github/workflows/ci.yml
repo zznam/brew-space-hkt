@@ -5,6 +5,11 @@ on:
     branches: [main]
 permissions:
   contents: read
+concurrency:
+  # A newer push cancels a pull request's run. On main, only the newest waiting run is kept.
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   validate:
     runs-on: ubuntu-latest
