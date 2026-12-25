@@ -8,7 +8,6 @@ module.exports = defineConfig([
       'coverage/**',
       'test-results/**',
       'playwright-report/**',
-      'graft/**',
       '.beads/**',
       'android/**',
       'ios/**',
