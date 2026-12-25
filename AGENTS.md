@@ -120,4 +120,3 @@ The phone is the product; wider screens are an enhancement. This applies to ever
 - `docs/react-native-plan.md`, `docs/mvp-features*.md`, `.beads/artifacts/vhk-qwb/prd.md`: plans and pilot acceptance criteria. The app does not meet them yet, and the plan's multi-app folder layout was superseded by the current single-app layout.
 - `docs/fe1-pos-plan.md`: design doc for the isolated POS module above — read before changing it.
 - `.beads/`: Beads issue tracker data (prefix `vhk`).
-- `graft/`: a local, gitignored code index. Don't commit or lint it.
